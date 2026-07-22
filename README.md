@@ -40,7 +40,7 @@
   
 ```js
 <This is an introduction>
- NOT developing The Bro Bots, two Discord bots
+ Studying Computer engineering at UPC - FIB
  Currently learning react ☣️
 ```
 
