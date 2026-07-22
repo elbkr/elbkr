@@ -3,30 +3,6 @@
 </p>
 <p align="center">
  
-<a href="https://twitter.com/elbkrrr">
- 
- <img src="images/contact/twitter.png" alt="twitter" width="40">
- 
- </a>
-
-<a href="https://discord.com/users/521311050193436682">
- 
- <img src="images/contact/discord.png" alt="discord" width="40"/>
- 
- </a>
-   
- <a href="mailto:zaakoukiayman@gmail.com">
- 
- <img src="images/contact/mail.png" alt="mail" width="40"/>
- 
- </a>
- 
- <a href="https://fiverr.com/elbkrr">
- 
- <img src="images/contact/fiverr.png" alt="fiverr" width="40"/>
- 
- </a>
-   
 </p>
 <p align="center">
 <img src="images/elbkr.png" width="300" />
@@ -76,4 +52,4 @@
 <details align="left">
   <summary>:star: GitHub Stats</summary>
    <img align="left" alt="CodeWithSwastik's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=elbkr&show_icons=true&hide_border=true&theme=graywhite" />
-</details> 
+</details>
