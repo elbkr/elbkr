@@ -46,18 +46,32 @@
 
 ### Languages and Tools:
 
-<a href="https://discord.js.org"><img align="left" alt="discord.js" width="32x" src="images/icons/discordjs.png" /></a>
-<a href="https://developer.mozilla.org/es/docs/Web/JavaScript"><img align="left" alt="js" width="26px" src="images/icons/js.png" /></a>
-<a href="https://reactjs.org"><img align="left" alt="react" width="26px" src="images/icons/react.png" /></a>
-<a href="https://cplusplus.com"><img align="left" alt="cpp" width="26px" src="images/icons/cpp.png" /></a>
-<a href="http://devdocs.io/c/"><img align="left" alt="c" width="26px" src="images/icons/c.png" /></a>
-<a href="https://nodejs.org/"><img align="left" alt="node.js" width="26px" src="images/icons/nodejs.png" /></a>
-<a href="https://www.mongodb.com"><img align="left" alt="mongodb" width="26px" src="images/icons/mongodb.png" /></a>
-<a href="https://www.npmjs.com"><img align="left" alt="npm" width="26px" src="images/icons/npm.png" /></a>
-<a href="https://developer.mozilla.org/es/docs/Web/CSS"><img align="left" alt="css" width="26px" src="images/icons/css.png" /></a>
-<a href="https://www.jetbrains.com"><img align="left" alt="JET Brains" width="32px" src="images/icons/jetbrains.png" /></a> <br />
-
----
+<p align="center">
+  <!-- Lenguajes de Programación -->
+  <code><a href="https://developer.mozilla.org/es/docs/Web/JavaScript"><img width="5%" alt="JavaScript" src="https://raw.githubusercontent.com/yurijserrano/Github-Profile-Readme-Logos/f994c418a134b58c4aec11152f6a4a33fa89da26/programming%20languages/javascript.svg" /></a></code>
+  <code><a href="https://www.java.com"><img width="5%" alt="Java" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" /></a></code>
+  <code><a href="https://python.org"><img width="5%" alt="Python" src="https://raw.githubusercontent.com/yurijserrano/Github-Profile-Readme-Logos/f994c418a134b58c4aec11152f6a4a33fa89da26/programming%20languages/python.svg" /></a></code>
+  <code><a href="https://learn.microsoft.com/en-us/dotnet/csharp/"><img width="5%" alt="C#" src="https://raw.githubusercontent.com/yurijserrano/Github-Profile-Readme-Logos/f994c418a134b58c4aec11152f6a4a33fa89da26/programming%20languages/c%23.svg" /></a></code>
+  <code><a href="https://cplusplus.com"><img width="5%" alt="C++" src="https://raw.githubusercontent.com/yurijserrano/Github-Profile-Readme-Logos/f994c418a134b58c4aec11152f6a4a33fa89da26/programming%20languages/c%2B%2B.svg" /></a></code>
+  <code><a href="http://devdocs.io/c/"><img width="5%" alt="C" src="https://raw.githubusercontent.com/yurijserrano/Github-Profile-Readme-Logos/f994c418a134b58c4aec11152f6a4a33fa89da26/programming%20languages/c.svg" /></a></code>
+  <br/>
+  <!-- Frameworks, Entornos y Testing -->
+  <code><a href="https://reactjs.org"><img width="5%" alt="React" src="https://raw.githubusercontent.com/yurijserrano/Github-Profile-Readme-Logos/f994c418a134b58c4aec11152f6a4a33fa89da26/frameworks/react.svg" /></a></code>
+  <code><a href="https://nodejs.org/"><img width="3.7%" alt="node.js" src="images/icons/nodejs.png" /></a></code>
+  <code><a href="https://discord.js.org"><img width="5%" alt="Discord.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/discordjs/discordjs-original.svg" /></a></code>
+  <code><a href="https://junit.org/junit5/"><img width="4%" alt="JUnit" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/junit/junit-original.svg" /></a></code>
+  <br/>
+  <!-- Bases de Datos -->
+  <code><a href="https://www.postgresql.org"><img width="5%" alt="PostgreSQL" src="https://raw.githubusercontent.com/yurijserrano/Github-Profile-Readme-Logos/f994c418a134b58c4aec11152f6a4a33fa89da26/databases/postgresql.svg" /></a></code>
+  <code><a href="https://www.mongodb.com"><img width="4%" alt="mongodb" src="images/icons/mongodb.png" /></a></code>
+  <code><a href="https://www.mysql.com"><img width="4%" alt="SQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" /></a></code>
+  <br/>
+  <!-- Herramientas e IDEs -->
+  <code><a href="https://unity.com"><img width="3.5%" alt="Unity" src="https://raw.githubusercontent.com/yurijserrano/Github-Profile-Readme-Logos/master/tools/unity.png" /></a></code>
+  <code><a href="https://git-scm.com"><img width="3.5%" alt="Git" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" /></a></code>
+  <code><a href="https://www.npmjs.com"><img width="5%" alt="NPM" src="https://raw.githubusercontent.com/yurijserrano/Github-Profile-Readme-Logos/f994c418a134b58c4aec11152f6a4a33fa89da26/others/npm.svg" /></a></code>
+  <code><a href="https://www.jetbrains.com"><img width="3.5%" alt="JET Brains" src="images/icons/jetbrains.png" /></a></code>
+</p>
 
 <details align="left">
   <summary>:star: GitHub Stats</summary>
