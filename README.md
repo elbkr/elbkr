@@ -51,5 +51,5 @@
 
 <details align="left">
   <summary>:star: GitHub Stats</summary>
-   <img align="left" alt="CodeWithSwastik's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=elbkr&show_icons=true&hide_border=true&theme=graywhite" />
+   <img align="left" alt="CodeWithSwastik's GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=elbkr&show_icons=true&include_all_commits=true&theme=jolly" />
 </details>
