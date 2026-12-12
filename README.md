@@ -5,7 +5,7 @@
  
 </p>
 <p align="center">
-<img src="images/elbkr.png" width="300" />
+<img src="images/banner.jpeg" width="" />
  </p>
 
  <p align ="center">
